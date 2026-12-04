@@ -1,0 +1,1138 @@
+.page {
+	--plum: #63384c;
+	--plum-deep: #452635;
+	--ink: #332932;
+	--muted: #81777d;
+	--gold: #bd915d;
+	--gold-light: #e8d3b3;
+	--paper: #fffefa;
+	--cream: #f7f4ed;
+	--line: #e9e4da;
+
+	background:
+		radial-gradient(ellipse at 8% 2%, rgb(208 185 151 / 22%), transparent 25%),
+		radial-gradient(ellipse at 94% 66%, rgb(218 199 207 / 32%), transparent 28%),
+		#f4f2ec;
+	color: var(--ink);
+	font-family: Heebo, Arial, sans-serif;
+	min-height: 100vh;
+	padding: 21px 28px 40px;
+	position: relative;
+}
+
+.pageGlow {
+	background: radial-gradient(ellipse, rgb(224 207 176 / 26%), transparent 67%);
+	height: 500px;
+	left: -180px;
+	pointer-events: none;
+	position: absolute;
+	top: 300px;
+	width: 500px;
+}
+
+.container {
+	margin: 0 auto;
+	max-width: 1120px;
+	position: relative;
+	width: 100%;
+}
+
+.topbar {
+	align-items: center;
+	display: flex;
+	gap: 28px;
+	justify-content: space-between;
+	margin: 0 auto 20px;
+	max-width: 1040px;
+	min-height: 47px;
+}
+
+.brand {
+	align-items: center;
+	color: var(--plum);
+	display: inline-flex;
+	font-size: 9px;
+	font-weight: 600;
+	gap: 10px;
+	letter-spacing: 0.16em;
+	text-decoration: none;
+}
+
+.brandMark {
+	align-items: center;
+	border: 1px solid var(--gold);
+	border-radius: 50%;
+	display: inline-flex;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 15px;
+	height: 37px;
+	justify-content: center;
+	letter-spacing: -0.12em;
+	padding-right: 2px;
+	width: 37px;
+}
+
+.brandMark span {
+	color: var(--gold);
+}
+
+.navLinks {
+	display: flex;
+	gap: 27px;
+	margin-left: auto;
+}
+
+.navLinks a {
+	color: #666f68;
+	font-size: 12px;
+	text-decoration: none;
+	transition: color 160ms ease;
+}
+
+.navLinks a:hover,
+.navLinks a:focus-visible {
+	color: var(--plum);
+}
+
+.profile {
+	background: var(--paper);
+	border: 1px solid rgb(213 207 194 / 68%);
+	border-radius: 25px;
+	box-shadow: 0 28px 80px rgb(50 53 42 / 12%);
+	margin: 0 auto;
+	max-width: 1040px;
+	overflow: hidden;
+}
+
+.hero {
+	background:
+		radial-gradient(ellipse at 90% 15%, rgb(160 111 133 / 27%), transparent 39%),
+		linear-gradient(125deg, var(--plum-deep) 0%, var(--plum) 62%, #714357 100%);
+	display: grid;
+	gap: clamp(42px, 7vw, 86px);
+	grid-template-columns: 0.86fr 1.14fr;
+	min-height: 490px;
+	overflow: hidden;
+	padding: 44px 80px 48px 68px;
+	position: relative;
+}
+
+.hero::after {
+	border: 1px solid rgb(232 211 179 / 19%);
+	border-radius: 50%;
+	content: "";
+	height: 460px;
+	position: absolute;
+	right: -170px;
+	top: -240px;
+	width: 460px;
+}
+
+.portraitFrame {
+	align-self: center;
+	height: 392px;
+	max-width: 315px;
+	position: relative;
+	width: 100%;
+}
+
+.portraitFrame::before {
+	border: 1px solid rgb(232 211 179 / 56%);
+	border-radius: 170px 170px 14px 14px;
+	content: "";
+	inset: -10px 10px 10px -10px;
+	position: absolute;
+}
+
+.portrait {
+	border-radius: 160px 160px 10px 10px;
+	height: 100%;
+	object-fit: cover;
+	object-position: 52% 44%;
+	position: relative;
+	width: 100%;
+}
+
+.heroCopy {
+	align-self: center;
+	color: white;
+	padding: 10px 0 4px;
+	position: relative;
+	z-index: 1;
+}
+
+.kicker {
+	align-items: center;
+	color: #e3c79f;
+	display: flex;
+	font-size: 9px;
+	font-weight: 500;
+	gap: 11px;
+	letter-spacing: 0.21em;
+	margin: 0 0 18px;
+}
+
+.kicker span {
+	background: var(--gold);
+	height: 1px;
+	width: 27px;
+}
+
+.hero h1 {
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: clamp(58px, 8vw, 88px);
+	font-weight: 400;
+	letter-spacing: -0.065em;
+	line-height: 0.91;
+	margin: 0;
+}
+
+.hero h1 em {
+	color: #e5c69b;
+	font-weight: 400;
+}
+
+.role {
+	color: #f1e9db;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 17px;
+	margin: 21px 0 0;
+}
+
+.companyLine {
+	color: #e8c8a2;
+	font-size: 10px;
+	letter-spacing: 0.04em;
+	margin: 5px 0 0;
+}
+
+.companyLine span {
+	color: rgb(255 255 255 / 68%);
+}
+
+.heroText {
+	color: rgb(255 255 255 / 72%);
+	font-size: 12px;
+	line-height: 1.75;
+	margin: 15px 0 0;
+	max-width: 330px;
+}
+
+.heroDivider {
+	align-items: center;
+	color: #d9b580;
+	display: flex;
+	gap: 12px;
+	margin: 21px 0 15px;
+	max-width: 385px;
+}
+
+.heroDivider::before,
+.heroDivider::after {
+	background: rgb(235 215 187 / 30%);
+	content: "";
+	flex: 1;
+	height: 1px;
+}
+
+.heroFacts {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	max-width: 405px;
+}
+
+.heroFacts div {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+}
+
+.heroFacts div + div {
+	border-left: 1px solid rgb(235 215 187 / 25%);
+	padding-left: 17px;
+}
+
+.heroFacts span {
+	color: #d8c5a9;
+	font-size: 8px;
+	letter-spacing: 0.12em;
+}
+
+.heroFacts strong {
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 14px;
+	font-weight: 400;
+}
+
+.scrollCue {
+	align-items: center;
+	color: #e8d7bf;
+	display: inline-flex;
+	font-size: 8px;
+	gap: 12px;
+	letter-spacing: 0.17em;
+	margin-top: 28px;
+	text-decoration: none;
+}
+
+.scrollCue span {
+	align-items: center;
+	border: 1px solid rgb(232 211 179 / 55%);
+	border-radius: 50%;
+	display: inline-flex;
+	font-size: 13px;
+	height: 25px;
+	justify-content: center;
+	transition: transform 160ms ease;
+	width: 25px;
+}
+
+.scrollCue:hover span {
+	transform: translateY(3px);
+}
+
+.contentGrid {
+	display: grid;
+	gap: 56px;
+	grid-template-columns: 1.04fr 0.96fr;
+	padding: 59px 72px 55px;
+}
+
+.mainColumn {
+	min-width: 0;
+}
+
+.sectionTitle {
+	margin-bottom: 21px;
+}
+
+.sectionEyebrow {
+	align-items: center;
+	color: var(--gold);
+	display: flex;
+	font-size: 8px;
+	font-weight: 600;
+	justify-content: space-between;
+	letter-spacing: 0.15em;
+	margin: 0 0 8px;
+}
+
+.sectionEyebrow span {
+	color: #a6a69d;
+	font-size: 8px;
+	font-weight: 400;
+}
+
+.sectionTitle h2,
+.familyCard h2 {
+	color: var(--plum);
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 31px;
+	font-weight: 400;
+	letter-spacing: -0.035em;
+	line-height: 1.1;
+	margin: 0;
+}
+
+.factGrid {
+	display: grid;
+	gap: 11px;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.factCard {
+	background: var(--cream);
+	border: 1px solid #eee9df;
+	border-radius: 12px;
+	display: grid;
+	grid-template-columns: 26px 1fr;
+	min-height: 77px;
+	padding: 13px 13px 12px;
+	transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.factCard:hover {
+	background: #f5eef0;
+	border-color: #dfcbd2;
+	transform: translateY(-2px);
+}
+
+.factIcon {
+	color: var(--gold);
+	font-size: 15px;
+	grid-row: span 2;
+	line-height: 1.1;
+}
+
+.factLabel {
+	color: #84877f;
+	font-size: 9px;
+	letter-spacing: 0.06em;
+}
+
+.factCard strong {
+	color: var(--plum);
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.educationCard {
+	background: #f8f6f1;
+	border-left: 2px solid var(--gold);
+	display: flex;
+	gap: 15px;
+	margin-top: 15px;
+	padding: 18px 16px;
+}
+
+.educationIcon {
+	color: var(--gold);
+	font-size: 20px;
+	line-height: 1;
+}
+
+.cardEyebrow {
+	color: var(--gold);
+	font-size: 8px;
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	margin: 0 0 6px;
+}
+
+.educationCard h3 {
+	color: var(--plum);
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 16px;
+	font-weight: 400;
+	margin: 0 0 8px;
+}
+
+.educationCard p:not(.cardEyebrow) {
+	color: #71786f;
+	font-size: 10px;
+	line-height: 1.65;
+	margin: 3px 0;
+}
+
+.familyCard {
+	background:
+		radial-gradient(ellipse at 100% 0, rgb(171 123 145 / 23%), transparent 47%),
+		var(--plum);
+	border-radius: 17px;
+	color: white;
+	min-width: 0;
+	overflow: hidden;
+	padding: 27px 27px 22px;
+}
+
+.familyCardTop .sectionEyebrow {
+	color: #d1ab78;
+}
+
+.familyCardTop .sectionEyebrow span {
+	color: rgb(255 255 255 / 48%);
+}
+
+.familyCard h2 {
+	color: #fffaf1;
+	font-size: 30px;
+}
+
+.familyIntro {
+	color: rgb(255 255 255 / 67%);
+	font-size: 10px;
+	line-height: 1.6;
+	margin: 9px 0 0;
+}
+
+.familyTree {
+	align-items: center;
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	margin: 22px 0 18px;
+	position: relative;
+}
+
+.familyTree::before,
+.familyTree::after {
+	background: rgb(230 206 169 / 55%);
+	content: "";
+	height: 1px;
+	left: 12.5%;
+	position: absolute;
+	top: 21px;
+	width: 75%;
+}
+
+.familyTree::after {
+	background: rgb(230 206 169 / 36%);
+	height: 20px;
+	left: 25%;
+	top: 22px;
+	width: 50%;
+}
+
+.familyNode {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 7px;
+	position: relative;
+	z-index: 1;
+}
+
+.familyNode > span {
+	align-items: center;
+	background: #795267;
+	border: 1px solid rgb(234 211 177 / 63%);
+	border-radius: 50%;
+	color: #f0d4a9;
+	display: flex;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 11px;
+	height: 42px;
+	justify-content: center;
+	width: 42px;
+}
+
+.familyNode small {
+	color: rgb(255 255 255 / 70%);
+	font-size: 7px;
+	letter-spacing: 0.09em;
+}
+
+.youNode > span {
+	background: #e5c493;
+	border-color: #e5c493;
+	color: var(--plum-deep);
+}
+
+.familyDetails {
+	border-top: 1px solid rgb(255 255 255 / 17%);
+}
+
+.familyDetails summary {
+	align-items: center;
+	color: #f5e9d6;
+	cursor: pointer;
+	display: flex;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 13px;
+	justify-content: space-between;
+	list-style: none;
+	min-height: 42px;
+	padding-top: 5px;
+}
+
+.familyDetails summary::-webkit-details-marker {
+	display: none;
+}
+
+.summaryIcon {
+	align-items: center;
+	border: 1px solid rgb(255 255 255 / 37%);
+	border-radius: 50%;
+	display: flex;
+	font-family: Arial, sans-serif;
+	font-size: 17px;
+	height: 23px;
+	justify-content: center;
+	transition: transform 180ms ease;
+	width: 23px;
+}
+
+.familyDetails[open] .summaryIcon {
+	transform: rotate(45deg);
+}
+
+.familyList {
+	animation: riseIn 220ms ease both;
+	padding: 2px 0 0;
+}
+
+.familyPerson {
+	align-items: flex-start;
+	display: flex;
+	gap: 10px;
+	padding: 9px 0;
+}
+
+.familyPerson + .familyPerson {
+	border-top: 1px solid rgb(255 255 255 / 11%);
+}
+
+.personDot {
+	background: #d6b781;
+	border-radius: 50%;
+	height: 5px;
+	margin-top: 6px;
+	width: 5px;
+}
+
+.familyPerson div {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.familyPerson div span {
+	color: #d8be97;
+	font-size: 8px;
+	letter-spacing: 0.09em;
+	text-transform: uppercase;
+}
+
+.familyPerson strong {
+	color: white;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 13px;
+	font-weight: 400;
+}
+
+.familyPerson small {
+	color: rgb(255 255 255 / 61%);
+	font-size: 9px;
+	line-height: 1.5;
+}
+
+.rootsSection {
+	background: #f8f6f0;
+	border-top: 1px solid #eeebe3;
+	padding: 38px 72px 42px;
+}
+
+.rootsHeader {
+	align-items: flex-end;
+	display: flex;
+	justify-content: space-between;
+}
+
+.rootsHeader .sectionTitle {
+	margin: 0;
+}
+
+.rootsHeader > p {
+	color: #7b8179;
+	font-size: 10px;
+	margin: 0 0 5px;
+}
+
+.addressCards {
+	display: grid;
+	gap: 12px;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	margin-top: 20px;
+}
+
+.addressCard {
+	align-items: flex-start;
+	background: var(--paper);
+	border: 1px solid var(--line);
+	border-radius: 12px;
+	display: flex;
+	gap: 13px;
+	min-height: 106px;
+	padding: 17px 16px;
+}
+
+.addressIcon {
+	align-items: center;
+	background: #f4edef;
+	border-radius: 50%;
+	color: var(--gold);
+	display: flex;
+	flex: 0 0 32px;
+	font-size: 19px;
+	height: 32px;
+	justify-content: center;
+}
+
+.addressCard > div {
+	flex: 1;
+}
+
+.addressCard > div > span {
+	color: var(--gold);
+	font-size: 8px;
+	font-weight: 600;
+	letter-spacing: 0.12em;
+}
+
+.addressCard address {
+	color: var(--ink);
+	font-size: 11px;
+	font-style: normal;
+	line-height: 1.65;
+	margin-top: 7px;
+}
+
+.maternalCard address {
+	color: var(--ink);
+}
+
+.footer {
+	align-items: center;
+	background: var(--paper);
+	display: flex;
+	flex-direction: column;
+	padding: 26px 20px 32px;
+}
+
+.footerOrnament {
+	color: var(--gold);
+	font-size: 14px;
+}
+
+.footer p {
+	color: #83847b;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 12px;
+	font-style: italic;
+	margin: 5px 0 2px;
+}
+
+.footer strong {
+	color: var(--plum);
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 15px;
+	font-weight: 400;
+}
+
+.actions {
+	align-items: center;
+	display: flex;
+	gap: 8px;
+}
+
+.actionButton,
+.copyButton {
+	align-items: center;
+	background: transparent;
+	border: 1px solid #d9d5cc;
+	border-radius: 30px;
+	color: var(--plum);
+	cursor: pointer;
+	display: inline-flex;
+	font: inherit;
+	font-size: 10px;
+	font-weight: 500;
+	gap: 7px;
+	justify-content: center;
+	min-height: 35px;
+	padding: 0 13px;
+	transition: background 150ms ease, border-color 150ms ease, transform 150ms ease;
+	white-space: nowrap;
+}
+
+.actionButton:hover,
+.copyButton:hover {
+	background: #f3efe6;
+	border-color: #cbb89c;
+	transform: translateY(-1px);
+}
+
+.primaryAction {
+	background: var(--plum);
+	border-color: var(--plum);
+	box-shadow: 0 5px 14px rgb(99 56 76 / 20%);
+	color: white;
+}
+
+.primaryAction:hover {
+	background: #78465c;
+	border-color: #78465c;
+}
+
+.actionButton:focus-visible,
+.copyButton:focus-visible {
+	outline: 3px solid #c69961;
+	outline-offset: 3px;
+}
+
+.actionIcon {
+	font-size: 15px;
+	line-height: 1;
+}
+
+.copyButton {
+	align-self: center;
+	border: 0;
+	color: var(--gold);
+	font-size: 9px;
+	margin-left: auto;
+	min-height: 30px;
+	padding: 0 6px;
+}
+
+.copyButton:hover {
+	background: #f8f5ef;
+}
+
+.copyStatus {
+	color: var(--plum);
+	font-size: 8px;
+	margin-left: auto;
+}
+
+@keyframes riseIn {
+	from { opacity: 0; transform: translateY(-4px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 850px) {
+	.page {
+		padding: 15px 16px 28px;
+	}
+
+	.hero {
+		gap: 40px;
+		grid-template-columns: 0.9fr 1.1fr;
+		padding: 38px 42px;
+	}
+
+	.portraitFrame {
+		height: 355px;
+	}
+
+	.contentGrid {
+		gap: 25px;
+		padding: 46px 39px;
+	}
+
+	.familyCard {
+		padding: 23px 19px 18px;
+	}
+
+	.rootsSection {
+		padding: 35px 39px;
+	}
+}
+
+@media (max-width: 650px) {
+	.page {
+		padding: 10px 9px 23px;
+	}
+
+	.topbar {
+		gap: 12px;
+		margin-bottom: 12px;
+	}
+
+	.brand {
+		font-size: 7px;
+		gap: 7px;
+		letter-spacing: 0.1em;
+	}
+
+	.brandMark {
+		font-size: 13px;
+		height: 32px;
+		width: 32px;
+	}
+
+	.navLinks {
+		display: none;
+	}
+
+	.profile {
+		border-radius: 19px;
+	}
+
+	.hero {
+		gap: 28px;
+		grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+		min-height: 370px;
+		padding: 28px 22px 29px;
+	}
+
+	.portraitFrame {
+		height: 280px;
+	}
+
+	.portraitFrame::before {
+		inset: -7px 7px 7px -7px;
+	}
+
+	.hero h1 {
+		font-size: clamp(42px, 10vw, 65px);
+	}
+
+	.kicker {
+		font-size: 7px;
+		letter-spacing: 0.12em;
+		line-height: 1.5;
+		margin-bottom: 13px;
+	}
+
+	.kicker span {
+		flex: 0 0 15px;
+		width: 15px;
+	}
+
+	.role {
+		font-size: 13px;
+		line-height: 1.5;
+		margin-top: 14px;
+	}
+
+	.heroText {
+		font-size: 10px;
+		line-height: 1.6;
+		margin-top: 10px;
+	}
+
+	.heroDivider {
+		margin: 13px 0 10px;
+	}
+
+	.heroFacts {
+		gap: 4px;
+	}
+
+	.heroFacts div + div {
+		padding-left: 8px;
+	}
+
+	.heroFacts span {
+		font-size: 6px;
+		letter-spacing: 0.06em;
+	}
+
+	.heroFacts strong {
+		font-size: 11px;
+	}
+
+	.scrollCue {
+		font-size: 7px;
+		gap: 7px;
+		margin-top: 18px;
+	}
+
+	.scrollCue span {
+		height: 21px;
+		width: 21px;
+	}
+
+	.contentGrid {
+		grid-template-columns: minmax(0, 1fr);
+		padding: 34px 23px;
+	}
+
+	.familyCard {
+		padding: 24px 22px 19px;
+	}
+
+	.rootsSection {
+		padding: 30px 23px;
+	}
+
+	.addressCards {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.rootsHeader {
+		align-items: flex-start;
+		flex-direction: column;
+		gap: 8px;
+	}
+}
+
+@media (max-width: 390px) {
+	.actionButton {
+		font-size: 0;
+		gap: 0;
+		padding: 0;
+		width: 35px;
+	}
+
+	.actionIcon {
+		font-size: 15px;
+	}
+
+	.hero {
+		gap: 20px;
+		padding-left: 16px;
+		padding-right: 16px;
+	}
+
+	.portraitFrame {
+		height: 250px;
+	}
+
+	.heroFacts strong {
+		font-size: 9px;
+	}
+
+	.heroFacts div + div {
+		padding-left: 5px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.page *,
+	.page *::before,
+	.page *::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		scroll-behavior: auto !important;
+		transition-duration: 0.01ms !important;
+	}
+}
+
+@media print {
+	@page {
+		margin: 9mm;
+		size: a4 portrait;
+	}
+
+	.page {
+		background: white;
+		min-height: 0;
+		padding: 0;
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+
+	.pageGlow,
+	.topbar,
+	.copyButton,
+	.copyStatus {
+		display: none !important;
+	}
+
+	.container,
+	.profile {
+		max-width: none;
+		width: 100%;
+	}
+
+	.profile {
+		border: 0;
+		border-radius: 0;
+		box-shadow: none;
+	}
+
+	.hero {
+		gap: 30px;
+		grid-template-columns: 0.82fr 1.18fr;
+		min-height: 260px;
+		padding: 20px 38px;
+	}
+
+	.portraitFrame {
+		aspect-ratio: 1853 / 2017;
+		height: auto;
+		max-width: 220px;
+	}
+
+	.portrait {
+		height: 100%;
+		object-fit: contain;
+		object-position: center;
+		width: 100%;
+	}
+
+	.hero h1 {
+		font-size: 62px;
+	}
+
+	.scrollCue {
+		display: none;
+	}
+
+	.contentGrid {
+		gap: 22px;
+		grid-template-columns: 1fr 0.92fr;
+		padding: 26px 38px;
+	}
+
+	.factCard {
+		min-height: 53px;
+		padding: 7px;
+	}
+
+	.familyCard {
+		padding: 13px 15px;
+	}
+
+	.familyIntro {
+		margin-top: 5px;
+	}
+
+	.familyTree {
+		margin: 12px 0 9px;
+	}
+
+	.familyTree::before {
+		top: 17px;
+	}
+
+	.familyTree::after {
+		height: 16px;
+		top: 18px;
+	}
+
+	.familyNode > span {
+		font-size: 9px;
+		height: 34px;
+		width: 34px;
+	}
+
+	.familyNode small {
+		font-size: 6px;
+	}
+
+	.familyDetails summary {
+		min-height: 31px;
+	}
+
+	.familyPerson {
+		padding: 5px 0;
+	}
+
+	.rootsSection {
+		padding: 19px 38px;
+	}
+
+	.addressCard {
+		min-height: 72px;
+		padding: 10px;
+	}
+
+	.footer {
+		padding: 14px 20px 18px;
+	}
+
+	.familyDetails > .familyList {
+		display: block !important;
+	}
+
+	.familyDetails .summaryIcon {
+		display: none !important;
+	}
+
+	.familyDetails summary {
+		list-style: none;
+	}
+
+	.familyDetails summary::marker,
+	.familyDetails summary::-webkit-details-marker {
+		content: "";
+		display: none !important;
+	}
+
+	.familyDetails summary .summaryIcon {
+		display: none !important;
+		visibility: hidden !important;
+	}
+
+	.hero,
+	.contentGrid,
+	.rootsSection,
+	.educationCard,
+	.familyCard,
+	.addressCard {
+		break-inside: avoid;
+	}
+}
